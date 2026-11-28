@@ -129,7 +129,7 @@ export const products: Product[] = [
     slug: 'geschenk-bildung', category: 'gifts', status: 'available', donationReference: 'Geschenk Bildung fuer alle', project: 'p26-214-bildung-fuer-alle',
     name: { de: 'Bildung für alle', en: 'Education for all', fr: 'L’éducation pour tous' },
     short: { de: 'Für unsere Bildungsarbeit in Berlin', en: 'For our education work in Berlin', fr: 'Pour notre travail éducatif à Berlin' },
-    description: { de: 'Ihre Spende hilft, Schulungen, Workshops und Begegnungen in Berlin kostenfrei anzubieten, mit Kinderbetreuung, damit alle teilnehmen können.', en: 'Your donation helps us offer trainings, workshops and encounters in Berlin free of charge, with childcare so that everyone can take part.', fr: 'Votre don nous aide à proposer gratuitement des formations, des ateliers et des rencontres à Berlin, avec garde d’enfants pour que tout le monde puisse participer.' },
+    description: { de: 'Ihre Spende hilft, Schulungen, Workshops und Begegnungen in Berlin kostenfrei anzubieten, damit alle teilnehmen können.', en: 'Your donation helps us offer trainings, workshops and encounters in Berlin free of charge so that everyone can take part.', fr: 'Votre don nous aide à proposer gratuitement des formations, des ateliers et des rencontres à Berlin, pour que tout le monde puisse participer.' },
     priceNote: { de: 'Betrag frei wählbar', en: 'Choose your amount', fr: 'Choisissez votre montant' },
   },
   // Abantu Coffee – Uganda Collection, see src/data/coffee.ts. Only the editions that are public (see showPlannedEditions).

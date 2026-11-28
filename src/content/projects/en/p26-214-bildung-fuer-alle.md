@@ -10,7 +10,7 @@ location: "Berlin and online"
 period: "October to December 2026 · training days 28 Nov, 5 Dec, 12 Dec and 19 Dec 2026"
 start: 2026-10-01
 end: 2026-12-31
-partners: ["AfricAvenir International e.V.", "Anchored Bridges Initiatives (ABI), Kampala"]
+partners: ["AfricAvenir International e.V.", "Anchored Bridges Initiatives (ABI), Kampala", "Royal College Namugongo, Uganda", "Pearl International School, Kampala (an Anchored Bridges Initiatives project)"]
 funders: ["Engagement Global with funds from the BMZ", "Stiftung Nord-Süd-Brücken (SDG programme)"]
 fundingNote: "Gefördert durch ENGAGEMENT GLOBAL mit Mitteln des BMZ"
 fundingLogos:
@@ -20,8 +20,8 @@ fundingLogos:
 disclaimer: "Bantu e.V. is solely responsible for the content of this publication; the positions presented here do not reflect the views of Engagement Global gGmbH or the Federal Ministry for Economic Cooperation and Development."
 sdgs: [4, 10]
 stats:
-  - { value: "4", label: "Saturdays, 5 hours each" }
-  - { value: "free", label: "incl. lunch, childcare and certificate" }
+  - { value: "4", label: "Saturdays, each 10:00 to 18:00" }
+  - { value: "free", label: "with training certificate" }
 photoBrief: "Group work on a training day in Berlin, screen with colleagues in Kampala"
 image: "/images/projects/p26-214-bildung-fuer-alle/gruppenarbeit-am-runden-tisch.webp"
 imageAlt: "Group work at a large round table: young people and adults write on posters and sticky notes, with pastries and fruit in the middle; colleagues from Kampala wave from the screen behind them."
@@ -30,7 +30,6 @@ gallery:
   - { src: "/images/projects/p26-214-bildung-fuer-alle/videokonferenz-mit-kampala.webp", thumb: "/images/projects/p26-214-bildung-fuer-alle/videokonferenz-mit-kampala-480.webp", width: 1600, height: 1073, thumbWidth: 480, thumbHeight: 322, alt: "Young people sit at a long table with laptops, notes and finger food; on the large screen a group in Kampala waves via video conference.", caption: "Live link with Kampala." }
   - { src: "/images/projects/p26-214-bildung-fuer-alle/gruppenarbeit-mit-moderation.webp", thumb: "/images/projects/p26-214-bildung-fuer-alle/gruppenarbeit-mit-moderation-480.webp", width: 1600, height: 1073, thumbWidth: 480, thumbHeight: 322, alt: "A facilitator points something out to three young people on a poster covered in colourful sticky notes; three people join by video in the background.", caption: "Group work with a facilitator." }
   - { src: "/images/projects/p26-214-bildung-fuer-alle/austausch-in-der-runde.webp", thumb: "/images/projects/p26-214-bildung-fuer-alle/austausch-in-der-runde-480.webp", width: 1600, height: 1073, thumbWidth: 480, thumbHeight: 322, alt: "Lively exchange at a wooden table: young people, one in a wheelchair, and adults laugh and talk; brainstorming posters and a “Bantu e.V.” poster on the wall.", caption: "Exchange around the table." }
-  - { src: "/images/projects/p26-214-bildung-fuer-alle/mittagspause-und-gespraeche.webp", thumb: "/images/projects/p26-214-bildung-fuer-alle/mittagspause-und-gespraeche-480.webp", width: 1600, height: 1073, thumbWidth: 480, thumbHeight: 322, alt: "Lunch break: participants stand in groups and chat, the long table holds pretzels, quiches, sandwiches and fruit; slides about Uganda on the screen.", caption: "Lunch on site and time to talk." }
 featured: true
 order: 2
 ---
@@ -41,12 +40,12 @@ Why do some children have access to good education and others do not, in Kampala
 
 | Date | Topic |
 |---|---|
-| Sat 28 Nov 2026 | Educational justice in global comparison |
-| Sat 5 Dec 2026 | The right to education and inclusive education |
-| Sat 12 Dec 2026 | Education financing and room for local action |
-| Sat 19 Dec 2026 | Bringing educational justice into your own practice, with closing session |
+| Sat 28 Nov 2026 | Educational justice: a global perspective |
+| Sat 5 Dec 2026 | Education rights and inclusive education |
+| Sat 12 Dec 2026 | Education funding and opportunities for local action |
+| Sat 19 Dec 2026 | Putting learning into practice and closing session |
 
-Each day **10:00–15:00**, on site in an accessible venue in Berlin (address sent with your confirmation) or online via Zoom. Free of charge, with lunch on site, a certificate of attendance and free childcare (please mention it when registering). 
+Each day **10:00–18:00**, on site in an accessible venue in Berlin (address sent with your confirmation) or online via Zoom. Free of charge, with a training certificate (foundation course “Understanding Educational Justice”).  The [flyer of the training series](/en/news/schulungsreihe-bildung-fuer-alle/#flyer) is on the event page.
 <!-- OPEN: state the working language of the sessions (German? English interpretation?) once confirmed. -->
 
 ## Who is it for?
@@ -58,6 +57,6 @@ Each day **10:00–15:00**, on site in an accessible venue in Berlin (address se
 
 ## Registration
 
-By e-mail to [info@bantu-ev.org](mailto:info@bantu-ev.org?subject=Registration%20Education%20for%20all). Please include your name, contact details, date(s), on site or online, and childcare needs. Registration closes on the Tuesday before each date (for 28 Nov: Tue, 24 Nov 2026). On-site places are limited; at least five places per date are reserved for people without an institutional affiliation.
+By e-mail to [info@bantu-ev.org](mailto:info@bantu-ev.org?subject=Registration%20Education%20for%20all). Please include your name, contact details, date(s), and whether you will attend on site or online. Registration closes on the Tuesday before each date (for 5 Dec: Tue, 1 Dec 2026; for 12 Dec: Tue, 8 Dec; for 19 Dec: Tue, 15 Dec). On-site places are limited; at least five places per date are reserved for people without an institutional affiliation.
 
 Questions: [info@bantu-ev.org](mailto:info@bantu-ev.org) · +49 176 3421 3765

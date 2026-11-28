@@ -94,6 +94,13 @@ export const fileRedirects = {
   '/downloads/berichte/bantu-ev-transparenzbericht-2025-de.pdf': '/berichte/',
   '/downloads/berichte/bantu-ev-annual-report-2025-en.pdf': '/en/reports/',
   '/downloads/berichte/bantu-ev-transparency-report-2025-en.pdf': '/en/reports/',
+  // P 26/214 flyer replaced by the one-page flyer (chair, 28.11.2026): old flyer picture links lead to the new flyer of the same language.
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-de-seite-1.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-de.jpg',
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-de-seite-2.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-de.jpg',
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-en-seite-1.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-en.jpg',
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-en-seite-2.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-en.jpg',
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-fr-seite-1.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-fr.jpg',
+  '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-fr-seite-2.jpg': '/images/veranstaltungen/bildung-fuer-alle-2026-flyer-schulungsreihe-fr.jpg',
   // Report corrections 12.11.2026: descriptive file name without version suffix.
   '/downloads/berichte/abi-women-and-crafts-report-en-v2.pdf': '/downloads/berichte/abi-women-and-crafts-report-en.pdf',
   '/documents/reports/Bantu_EDIRI_Cerebral_Palsy_Pilot_Report_2023.pdf': '/downloads/berichte/bantu-ev-ediri-pilot-report-2023-en.pdf',

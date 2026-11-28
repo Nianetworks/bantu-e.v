@@ -107,6 +107,8 @@ const eventSchema = ev ? [ev] : [];
   .flyer__link { display: block; }
   .flyer__page img { display: block; width: 100%; height: auto; }
   .flyer__page figcaption { padding: .5rem .8rem; font-size: .9rem; color: var(--muted); }
+  /* A one-page flyer is shown at a readable size, not stretched over the whole column (28.11.2026). */
+  .flyer__pages:has(> .flyer__page:only-child) { max-width: 34rem; }
   .event-box { position: sticky; top: 100px; }
   .poster-box { position: sticky; top: 100px; }
   .poster-link { display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); }
