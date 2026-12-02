@@ -19,9 +19,9 @@ fundingLogos:
 disclaimer: "Für die Inhalte der Publikationen ist allein die bezuschusste Institution verantwortlich. Die hier dargestellten Positionen geben nicht den Standpunkt der Senatsverwaltung für Bildung, Jugend und Familie und der Stiftung Nord-Süd-Brücken wieder."
 sdgs: [4, 11, 15]
 stats:
-  - { value: "3", label: "learning groups, grades 9–11" }
-  - { value: "45", label: "students" }
-  - { value: "12", label: "sessions: workshops, field trip, exhibition" }
+  - { value: "2", label: "school workshops at the Französisches Gymnasium Berlin" }
+  - { value: "4", label: "further project events: architecture, walking tour, agriculture, closing event" }
+  - { value: "6", label: "dates from 3 to 17 December 2026" }
 photoBrief: "Students at the rammed-earth workshop (with consent only), hands with clay and seeds"
 image: "/images/projects/p26-224-erde-saat-erbe/stampflehm-workshop.webp"
 imageAlt: "Young people compact red earth in a wooden formwork with rammers in a workshop; buckets of clay beside them."
@@ -43,16 +43,25 @@ Colonialism is not a closed chapter. Its consequences are still visible in how w
 - Seeds, soil and colonial agriculture (links to Uganda, Burundi, DR Congo, Tanzania)
 - Colonial traces in the African Quarter in Berlin-Wedding and the Berlin Conference of 1884/85 (links to Cameroon, Togo, Namibia, Tanzania)
 
-## Formats
+## Dates in December 2026
 
-- **Module 1:** workshop building a rammed-earth element (4 lessons)
-- **Module 2:** workshop with sowing and an observation log (4 lessons)
-- **Field trip** “Colonial traces in the African Quarter” (3 hours)
-- **Mini exhibition** by the students at each participating school
+**School workshops at the Französisches Gymnasium Berlin** (facilitator: Lawrence Oduro-Sarpong; coordinator: Maria Leue, AfricAvenir):
 
-## Grades and schools
+- **Thu 3 December 2026, Part 1: Colonial legacies and racism today.** Colonial legacies in architecture, agriculture and everyday life; clarifying key concepts, recognising racist patterns of thought.
+- **Wed 16 December 2026, Part 2: Decolonial thinking and action.** Knowledge from Africa and the diaspora, cultural appropriation; challenging everyday racism, creating work for the exhibition.
 
-Grades 9 to 11, embedded in geography, history and biology lessons. We will name the participating schools here once they have confirmed.
+The time is arranged with the school; each workshop lasts up to four hours. [Flyer and details of the school workshops](/en/news/erde-saat-erbe-schulworkshops-dezember-2026/)
+
+**Other project events** (participation is arranged separately):
+
+- Thu 10 December 2026: architecture workshop
+- Fri 11 December 2026: walking tour “Colonial legacies in Berlin”
+- Mon 14 December 2026: online agriculture workshop
+- Thu 17 December 2026: closing event “Heritage and responsibility”
+
+## Partner school
+
+Französisches Gymnasium Berlin (Lycée Français), Derfflingerstraße 7, 10785 Berlin, [www.fg-berlin.eu](https://www.fg-berlin.eu). The project is aimed at grades 9 to 11 and is embedded in geography, history and biology lessons. Information and participation through the school.
 
 ## Contact
 

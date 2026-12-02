@@ -19,9 +19,9 @@ fundingLogos:
 disclaimer: "Für die Inhalte der Publikationen ist allein die bezuschusste Institution verantwortlich. Die hier dargestellten Positionen geben nicht den Standpunkt der Senatsverwaltung für Bildung, Jugend und Familie und der Stiftung Nord-Süd-Brücken wieder."
 sdgs: [4, 11, 15]
 stats:
-  - { value: "3", label: "groupes d’élèves, de la 9e à la 11e année" }
-  - { value: "45", label: "élèves" }
-  - { value: "12", label: "séances : ateliers, sortie, exposition" }
+  - { value: "2", label: "ateliers scolaires au Französisches Gymnasium Berlin" }
+  - { value: "4", label: "autres rendez-vous : architecture, parcours, agriculture, clôture" }
+  - { value: "6", label: "dates du 3 au 17 décembre 2026" }
 photoBrief: "Élèves à l’atelier pisé (uniquement avec consentement), mains avec de l’argile et des semences"
 image: "/images/projects/p26-224-erde-saat-erbe/stampflehm-workshop.webp"
 imageAlt: "Des jeunes compactent de la terre rouge dans un coffrage en bois avec des dames dans un atelier ; à côté, des seaux d’argile."
@@ -43,16 +43,25 @@ Le colonialisme n’est pas un chapitre clos. Ses effets se voient encore dans n
 - Semences, sols et agriculture coloniale (liens avec l’Ouganda, le Burundi, la RD Congo et la Tanzanie)
 - Traces coloniales dans le Quartier africain de Berlin-Wedding et la conférence de Berlin de 1884/85 (liens avec le Cameroun, le Togo, la Namibie et la Tanzanie)
 
-## Formats
+## Dates en décembre 2026
 
-- **Module 1 :** atelier de construction d’un élément en pisé (4 heures de cours)
-- **Module 2 :** atelier de semis avec carnet d’observation (4 heures de cours)
-- **Sortie** « Traces coloniales dans le Quartier africain » (3 heures)
-- **Mini-exposition** des élèves dans chaque école participante
+**Ateliers scolaires au Französisches Gymnasium Berlin** (intervenant : Lawrence Oduro-Sarpong ; coordination : Maria Leue, AfricAvenir) :
 
-## Niveaux et écoles
+- **Jeu. 3 décembre 2026, volet 1 : Héritage colonial et racisme aujourd’hui.** Traces coloniales dans l’architecture, l’agriculture et le quotidien ; clarifier les notions, reconnaître les schémas de pensée racistes.
+- **Mer. 16 décembre 2026, volet 2 : Penser et agir de manière décoloniale.** Savoirs d’Afrique et de la diaspora, appropriation culturelle ; agir contre le racisme au quotidien, créer pour l’exposition.
 
-De la 9e à la 11e année, en lien avec les cours de géographie, d’histoire et de biologie. Nous citerons ici les écoles participantes dès qu’elles auront confirmé.
+L’horaire est convenu avec l’école ; chaque atelier dure quatre heures au maximum. [Dépliant et détails des ateliers scolaires](/fr/actualites/erde-saat-erbe-schulworkshops-dezember-2026/)
+
+**Autres rendez-vous du projet** (participation à convenir séparément) :
+
+- Jeu. 10 décembre 2026 : atelier architecture
+- Ven. 11 décembre 2026 : parcours « Traces du colonialisme à Berlin »
+- Lun. 14 décembre 2026 : atelier agriculture en ligne
+- Jeu. 17 décembre 2026 : clôture « Héritage et responsabilité »
+
+## Établissement partenaire
+
+Französisches Gymnasium Berlin (Lycée Français), Derfflingerstraße 7, 10785 Berlin, [www.fg-berlin.eu](https://www.fg-berlin.eu). Le projet s’adresse aux classes de la 9e à la 11e année et s’inscrit dans les cours de géographie, d’histoire et de biologie. Informations et participation auprès de l’école.
 
 ## Contact
 

@@ -19,9 +19,9 @@ fundingLogos:
 disclaimer: "Für die Inhalte der Publikationen ist allein die bezuschusste Institution verantwortlich. Die hier dargestellten Positionen geben nicht den Standpunkt der Senatsverwaltung für Bildung, Jugend und Familie und der Stiftung Nord-Süd-Brücken wieder."
 sdgs: [4, 11, 15]
 stats:
-  - { value: "3", label: "Lerngruppen der Klassen 9–11" }
-  - { value: "45", label: "Schüler*innen" }
-  - { value: "12", label: "Termine: Workshops, Exkursion, Ausstellung" }
+  - { value: "2", label: "Schulworkshops am Französischen Gymnasium Berlin" }
+  - { value: "4", label: "weitere Projekttermine: Architektur, Exkursion, Landwirtschaft, Abschluss" }
+  - { value: "6", label: "Termine vom 3. bis 17. Dezember 2026" }
 photoBrief: "Schüler*innen beim Stampflehm-Workshop (nur mit Einverständnis), Hände mit Lehm und Saatgut"
 image: "/images/projects/p26-224-erde-saat-erbe/stampflehm-workshop.webp"
 imageAlt: "Jugendliche verdichten in einer Werkstatt rote Erde in einer Holzschalung mit Stampfern; daneben Eimer mit Lehm."
@@ -46,17 +46,26 @@ Kolonialismus ist keine abgeschlossene Epoche. Seine Folgen zeigen sich bis heut
 - Saatgut, Boden und koloniale Landwirtschaft (Bezüge zu Uganda, Burundi, DR Kongo, Tansania)
 - Koloniale Spuren im Afrikanischen Viertel in Berlin-Wedding und die Kongokonferenz 1884/85 (Bezüge zu Kamerun, Togo, Namibia, Tansania)
 
-## Formate
+## Termine im Dezember 2026
 
-- **Modul 1:** Workshop mit Bau eines Stampflehm-Elements (4 Schulstunden)
-- **Modul 2:** Workshop mit Aussaat und Beobachtungsprotokoll (4 Schulstunden)
-- **Exkursion** „Koloniale Spuren im Afrikanischen Viertel“ (3 Stunden)
-- **Mini-Ausstellung** der Schüler*innen an jeder beteiligten Schule
+**Schulworkshops am Französischen Gymnasium Berlin** (Referent: Lawrence Oduro-Sarpong; Koordination: Maria Leue, AfricAvenir):
 
-## Jahrgangsstufen und Schulen
+- **Do 03.12.2026, Teil 1: Koloniales Erbe und Rassismus heute.** Koloniale Spuren in Architektur, Landwirtschaft und Alltag; Begriffe klären, rassistische Denkmuster erkennen.
+- **Mi 16.12.2026, Teil 2: Dekolonial denken und handeln.** Wissen aus Afrika und der Diaspora, kulturelle Aneignung; gegen Alltagsrassismus handeln, eigene Ausstellungsbeiträge.
 
-Klassenstufen 9 bis 11, eingebunden in den Fachunterricht Geografie, Geschichte und Biologie. Die beteiligten Schulen nennen wir hier, sobald ihre Zusage vorliegt.
-<!-- OPEN: Schulen mit Bezirk eintragen (Zusage bis 12.11.2026, Meldung an SNSB bis 13.11.2026). Nach den Ausstellungen PDF-Dokumentation verlinken. Berlin-Logo (Senatsverwaltung) als fundingLogo ergänzen – Pflicht laut Fördervertrag Ziffer 9. -->
+Die Uhrzeit wird mit der Schule abgestimmt; jeder Workshop dauert höchstens vier Stunden. [Flyer und Einzelheiten zu den Schulworkshops](/aktuelles/erde-saat-erbe-schulworkshops-dezember-2026/)
+
+**Weitere Projekttermine** (Teilnahme wird gesondert abgestimmt):
+
+- Do 10.12.2026: Architektur-Workshop
+- Fr 11.12.2026: Exkursion „Koloniale Spuren in Berlin“
+- Mo 14.12.2026: Online-Workshop Landwirtschaft
+- Do 17.12.2026: Abschluss „Erbe und Verantwortung“
+
+## Partnerschule
+
+Französisches Gymnasium Berlin (Lycée Français), Derfflingerstraße 7, 10785 Berlin, [www.fg-berlin.eu](https://www.fg-berlin.eu). Das Projekt richtet sich an die Klassenstufen 9 bis 11 und ist in den Fachunterricht Geografie, Geschichte und Biologie eingebunden. Information und Teilnahme über die Schule.
+<!-- OPEN: Klasse/Jahrgang und Uhrzeiten der Schulworkshops nachtragen, sobald bestätigt. Nach dem Abschluss Dokumentation verlinken. -->
 
 ## Kontakt
 
